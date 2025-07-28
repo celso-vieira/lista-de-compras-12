@@ -1,8 +1,32 @@
 * {
   margin: 0;
   padding: 0;
+  font: inherit;
   box-sizing: border-box;
 
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+:root {
+  --bg-color: #F4F5FB;
+  --bg-input: #FFFFFF;
+
+  --pink: #CA3884;
+  --pink-hover: #A52C6B;
+  --error: #C93847;
+
+  --heading-color: #080B12;
+  --text-color: #374151;
+  --placeholder-color: #9CA3AF;
+
+  --border-color: #D1D5DB;
+  --border-hover: #B9C2D0;
+
+  --font-family: "Inter", sans-serif;
+}
+
+body {
+  max-width: 85.375rem;
+  font: 500 1rem/1.5rem var(--font-family);
 }
