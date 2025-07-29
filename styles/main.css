@@ -1,0 +1,27 @@
+.back {
+  margin-block: 2rem 0.5rem;
+
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+
+  cursor: pointer;
+
+  & img {
+    height: 1.2rem;
+    width: 1.2rem;
+  }
+  
+  & span {
+    color: var(--pink);
+  }
+}
+
+@media (width >= 80em) {
+  main {
+    max-width: 40rem;
+    margin-inline: auto;
+  }
+}
+
+

@@ -27,6 +27,24 @@
 }
 
 body {
-  max-width: 85.375rem;
-  font: 500 1rem/1.5rem var(--font-family);
+  max-width: 24.375rem;
+  font: 500 1rem/1.5 var(--font-family);
+
+  padding-inline: 2rem;
+  background-color: var(--bg-color);
+}
+
+span {
+  font: 500 1rem/1 var(--font-family);
+  letter-spacing: -0.02rem;
+}
+
+h1 {
+  font: 700 1.5rem/2 var(--font-family);
+}
+
+@media (width >= 80em) {
+  body {
+    max-width: 85.375rem;
+  }
 }
