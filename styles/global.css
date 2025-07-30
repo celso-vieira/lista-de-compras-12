@@ -2,6 +2,7 @@
   margin: 0;
   padding: 0;
   font: inherit;
+  color: inherit;
   box-sizing: border-box;
 
   -webkit-font-smoothing: antialiased;
@@ -26,12 +27,25 @@
   --font-family: "Inter", sans-serif;
 }
 
+::placeholder {
+  color: var(--placeholder-color);
+}
+
+a {
+  line-height: 0
+}
+
+/* input[type = text] {
+  color: var(--text-color);
+} */
+
 body {
   max-width: 24.375rem;
   font: 500 1rem/1.5 var(--font-family);
 
   padding-inline: 2rem;
   background-color: var(--bg-color);
+  color: var(--text-color);
 }
 
 span {
@@ -41,6 +55,9 @@ span {
 
 h1 {
   font: 700 1.5rem/2 var(--font-family);
+  color: var(--heading-color);
+
+  margin-bottom: 2.75rem;
 }
 
 @media (width >= 80em) {
