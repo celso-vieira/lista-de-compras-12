@@ -60,6 +60,11 @@ h1 {
   margin-bottom: 2.75rem;
 }
 
+p {
+  font-weight: 600;
+  color: var(--bg-input);
+}
+
 @media (width >= 80em) {
   body {
     max-width: 85.375rem;
