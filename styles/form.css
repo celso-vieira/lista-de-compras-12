@@ -79,6 +79,7 @@ form.items-list {
 
     & a {
       margin-left: auto;
+      line-height: 0;
     }
   }
 }

@@ -31,10 +31,6 @@
   color: var(--placeholder-color);
 }
 
-a {
-  line-height: 0
-}
-
 /* input[type = text] {
   color: var(--text-color);
 } */
