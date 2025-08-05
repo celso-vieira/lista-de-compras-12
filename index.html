@@ -28,7 +28,7 @@
 
     <h1>Compras da semana</h1>
 
-    <form action="">
+    <form action="" id="add-items">
       <div class="add-item">
         <input class="py-0.75 bd-rd" type="text" name="items-name" id="items-name" placeholder="Adicione um novo item">
 
@@ -36,31 +36,7 @@
       </div>
     </form>
 
-    <form action="" class="items-list">
-      <div class="item">
-        <div class="box-check">
-          <input type="checkbox" name="item-name" id="item-name">
-        </div>
-
-        <label>Pão de forma</label>
-
-        <a href="#">
-          <img src="./assets/icons/Frame.svg" alt="">
-        </a>
-      </div>
-
-      <div class="item">
-        <div class="box-check">
-          <input type="checkbox" name="item-name" id="item-name">
-        </div>
-
-        <label>Pão de forma</label>
-
-        <a href="#">
-          <img src="./assets/icons/Frame.svg" alt="">
-        </a>
-      </div>
-
+    <form action="" class="items-list" id="form2">
       <div class="item">
         <div class="box-check">
           <input type="checkbox" name="item-name" id="item-name">
@@ -84,5 +60,7 @@
       </a>
     </div>
   </main>
+
+  <script src="scripts.js"></script>
 </body>
 </html>
